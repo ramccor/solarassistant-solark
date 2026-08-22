@@ -28,7 +28,7 @@ its service is done **on the calendar**, not on the hour meter.
 | February | Routine only; check fuel level |
 | March | Order spring supplies; check combiner boxes and wall disconnect after winter |
 | **April** | **Summer tilt (≈15°) + update SolarAssistant; wash panels; full inspection** |
-| **May** | **Generator annual service; generator load test; mow under the array** |
+| **May** | **Generator annual service; generator load test; trailer walk-around; mow under the array** |
 | June | Inverter/battery room ventilation; check the battery packs match each other |
 | July | Plan anti-gel; vegetation check |
 | August | Firmware check; test the alerts |
@@ -97,6 +97,7 @@ its service is done **on the calendar**, not on the hour meter.
 
 ![Table 37 — the generator manual's service schedule; use the "Every 250 Hrs / 1 Year" column for the May service and add the "Every 500 Hrs / 2 Years" column every second year](images/cheat-gen-table37.png)
 *Patriot O&M manual, Table 37. Tick marks show which column each job falls in.*
+- [ ] **Trailer walk-around** while you are at the generator: frame, tires (pressure and tread), hub seals, lug nuts, jack and tongue not sinking. *(Pre-trip checklist section below.)* **You will need:** tire gauge, flashlight.
 
 ### June
 
@@ -151,6 +152,45 @@ its service is done **on the calendar**, not on the hour meter.
 - [ ] Look at the battery setpoints with the installer if needed: shutdown %, restart %, generator start % — do they still suit the winter deficit? Low-battery alert tested.
 - [ ] Year-end: write down generator hours and fuel used. Decide whether next May is the yearly service or the every-second-year one.
 
+## Before the generator trailer is ever moved — factory pre-trip checklist
+
+The generator sits on a **7,000 lb tandem-axle trailer with electric brakes and a breakaway
+switch** (Patriot manual Table 57; built by Helmuth Precision Trailer). The Patriot manual
+gives **no periodic service schedule for the trailer** — only this inspection, to be done
+**every time before towing**. Bearing, brake and tire service intervals come from the
+trailer and axle makers' manuals, which we do not have yet (see *Stop and call*).
+
+> **⚠ WARNING:** Never tow without **crossed safety chains and the breakaway cable
+> fastened to the tow vehicle's frame** (not to the chains or hitch). **Never exceed
+> 60 mph.** Nobody rides on the trailer. Never use the trailer without the generator
+> bolted to it. Do not tow if any item below fails — fix it first with genuine factory parts.
+
+**You will need:** tire-pressure gauge, tread-depth gauge (or a quarter), flashlight, a
+helper to check the lights, light grease for the coupler, wheel chocks.
+
+- [ ] **Electrical plug** into the tow vehicle seated and locked.
+- [ ] **Lights and reflectors** clean and working, with the helper watching: clearance lights, tail lights, turn signals, 4-way flashers, brake lights. Reflectors present — those on the rear are the red ones, elsewhere amber.
+- [ ] **Landing gear / jack** fully raised, crank handle secured, support frame undamaged.
+- [ ] **Suspension**: no worn parts, no loose fasteners.
+- [ ] **Brakes**, brake chambers, hoses and lines: working and adjusted. Test the trailer brakes at walking pace before the road.
+- [ ] **Wheels / rims** not bent or damaged.
+- [ ] **Tires** — every one: tread **at least 2/32 in**, worn evenly, no cuts or sidewall damage, valve caps and stems present, inflated to the pressure on the tire sidewall / trailer placard (use the gauge).
+- [ ] **Hub oil seals / axle seals** not leaking.
+- [ ] **Lug nuts** all present and tight.
+- [ ] **Frame and cross-members**: no cracks, broken welds or holes.
+- [ ] **Mud flaps** mounted and undamaged.
+- [ ] **Drawbar / coupler**: tongue not cracked, safety cable good, coupler locks onto the ball/pintle. Lubricate the coupler lightly — **never hammer it**.
+- [ ] **Safety chains crossed** and hooked; **breakaway cable** to the tow vehicle frame, with slack to move but not so much it drags.
+- [ ] Trailer sits **level or slightly nose-up** on the hitch. Load within the trailer's GVWR, GAWR and tongue rating (on the tongue plate).
+- [ ] **Generator prepared for travel** per the Patriot manual: controller off at the panel breakers, doors latched, loose items stowed, fuel cap tight.
+- [ ] Safety and information decals legible — replace any that are not.
+
+**Parked year-round (this site):** once a year, during the May generator service, also
+walk the trailer for the frame, tire and seal items above, check tire pressure, and make
+sure the jack and tongue are not sinking into the ground. **Ask the trailer and axle makers
+for their manuals** — they hold the bearing repack, brake adjustment, lug-nut torque and
+breakaway-battery rules that a parked trailer still needs.
+
 ## Every two years and longer
 
 | When | What | You will need |
@@ -190,6 +230,7 @@ generator and the inverters are, labelled.
 
 ## Stop and call for help when…
 
+- The trailer has to be towed and you do not have the trailer and axle manufacturer's manuals — **Helmuth Precision Trailer, Millersburg IN, (574) 642-3174**, with the VIN from the tongue plate. Bearing, brake and lug-torque rules are theirs, not the Patriot manual's.
 - The Monday generator exercise did not run and you cannot see why.
 - A generator fault will not clear, or *Start Failure* shows twice.
 - A battery pack reads differently from the others in June's check.
@@ -203,6 +244,7 @@ generator and the inverters are, labelled.
 | Installer — [INSTALLER], Mainstream Green Solutions, Lexington TN | (731) 697-1665 · [INSTALLER-EMAIL] · www.mainstreamgreensolutions.com |
 | Sol-Ark Technical Support (inverters) | 7 days a week, not 24 h — support@sol-ark.com |
 | Generator service | Wildcat / Patriot dealer — number on the generator's nameplate |
+| Trailer — Helmuth Precision Trailer, Millersburg IN | Trailer and axle manuals, genuine trailer parts | (574) 642-3174 |
 
 ## Technical detail
 

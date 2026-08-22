@@ -75,6 +75,7 @@ than a year without a stabiliser — check the additive's label for both.
 | **Squeegee on a 6–8 ft+ pole**, 3–5 gal bucket, hose and spray nozzle | 1 each | — | April panel wash |
 | **Soft broom or leaf blower** | 1 | — | Fresh snow on the panels |
 | **Battery Tender Plus 12 V / 1.25 A** (already installed) | spare optional | Deltran 022-0185G-DL-WH | Generator starting battery |
+| **Tire-pressure gauge, tread-depth gauge, wheel chocks (2), light grease** | 1 each | — | Trailer pre-trip checklist and the May trailer walk-around |
 | **Spare 120 V extension cord** (rated 15 A, outdoor) | 1 | Plugs into the generator's **X9 NEMA 5-15 inlet, 15 A 120 V** (Table 22, Hubbell HBL5278C socket) | Generator inlet if its cord fails |
 
 ## E. Shopping checklist — when to buy
