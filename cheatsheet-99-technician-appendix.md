@@ -163,13 +163,40 @@ then back off 10–20 % for loads and governor headroom. Portable: ~50 % of gene
 capacity — e.g. 12 kW → ~6 kW → ~120 A DC total → **60 A per inverter** on two inverters.
 ~20 A × ~50 V ≈ 1 kW per inverter.
 
-#### Generator — Wildcat Patriot 40 kW, DSE 6110 MKIII
+#### Generator — Wildcat Patriot 40 kW, model PA0040D4KSXM, serial [SERIAL]
+
+![Build Specific Data Sheet for this unit](images/cheat-gen-build-sheet.png)
+*The unit's build sheet (Wildcat Power Gen). Where this disagrees with the generic Patriot manual, the build sheet and the component manuals win. Note the controller is a DSE 7320 MKII and the engine is a Hyundai DM03PG (LEG04).*
+
+**As built:** engine Hyundai **DM03PG S/N [SERIAL]** (product code LEG04, EPA family
+SDICL03.4LEB/LED MY2025; EGR + DOC, **no SCR / no DEF**); alternator Stamford
+**UCI224E1 S/N [SERIAL]**; controller **DSE 7320 MKII S/N [SERIAL]**; canopy 4H.6182;
+trailer Helmuth **7K210SMBES, VIN [VIN]**; factory completed 2025-07-31.
 
 **Ratings (single-phase 120/240 V):** 36 kW prime, **150 A** per leg, 50 kVA nameplate.
-Derate 1.5 % per 10 °F above 77 °F. Fuel: **3.6 gal/h full load, 2.8 at 75 %, 2.0 at
-50 %.** Control panel inside the enclosure behind the **left rear door**: control-supply
-switch, DSE controller, MCCB, emergency stop. (The spec page says "oil change 500 h";
-Table 37 puts oil and filter in the 250 h / 1 year column — follow Table 37.)
+Derate 1.5 % per 10 °F above 77 °F. Fuel (Patriot manual): **3.6 gal/h full load, 2.8 at
+75 %, 2.0 at 50 %**; the Hyundai DM03 sheet gives 4.41 / 3.30 / 2.32 gal/h — budget with
+the higher. Control panel inside the enclosure behind the **left rear door**:
+control-supply switch, DSE controller, MCCB, emergency stop.
+
+**Where the component manuals override the Patriot manual** (full table on the site page):
+
+| Item | Patriot manual | Hyundai / DSE / Stamford manual — **use this** |
+|---|---|---|
+| Engine oil | SAE 15W-40 API CI-4 | **SAE 10W-30/40, API CJ-4 or CK-4 low-ash** (ACEA E6/E9). CI-4 can poison the DOC. |
+| Oil capacity | 2.5 gal / 9.7 L *or* 13.3 qt | **12.6 L max, 6.0 L min** |
+| Oil + filter | 250 h / 1 yr | **500 h or 1 yr** (1,000 h with CK-4 + oil-level sensor) |
+| Fuel filter | 250 h / 1 yr | **500 h**; Hyundai fuel additive **500203-00127** at each change |
+| Coolant | LLC/ELC 50/50, no interval | 45–50 %; **general 1,200 h / 1 yr, Hyundai LLC (500201-00012 3 L) 6,000 h / 3 yr**; check concentration every 500 h; engine 4.7 L + radiator |
+| Belt | adjust 250 h, replace 500 h / 2 yr | auto-tensioner; inspect 1,000 h / 6 mo, **replace 3,000 h / 3 yr** |
+| Valve clearance | 500 h / 2 yr | **maintenance-free** |
+| Air cleaner | replace 500 h / 2 yr | clean / replace **as required** (restriction indicator) |
+| Charging alternator | 12 V 50 A | **12 V 110 A** |
+| Controller | DSE 6110 MKIII | **DSE 7320 MKII** — see below |
+| Alternator bearings | — | sealed for life; inspect periodically; plan replacement ≤ 30,000 h |
+
+![Hyundai DM03 Regular Inspection Table](images/cheat-gen-hyundai-inspection-table.png)
+*Hyundai Doosan Infracore DM03 O&M manual (950106-102009EN), Regular Inspection Table. ○ inspect/adjust, ● replace. Read it with Table 37: on a calendar-limited site both come to an annual oil/fuel-filter service.*
 
 **Auto requirement:** Sol-Ark manual — *"the gen must be in automatic mode"*. In Auto the
 DSE waits for the remote-start contact and runs its own start, warm-up, cool-down and
@@ -177,9 +204,11 @@ stop timers.
 
 | Want to… | On the DSE panel |
 |---|---|
-| Start by hand | **Manual** (LED lights) → **Start** once. Run unloaded ~3 min before closing the MCCB. |
-| Stop by hand | Open the MCCB, idle ~5 min, **Stop** once — cool-down timer, then stops. |
-| Clear a fault | **Long-press Stop/Reset** until the fault clears. Fix the cause first. |
+| Start by hand | **Manual** (LED lights) → **Start** once. Run unloaded ~3 min. To put it on load: **Transfer to Generator** (key above the button row, far right). |
+| Stop by hand | **Transfer to Mains** / open the MCCB, idle ~5 min, **Stop/Reset** once — cool-down timer, then stops. |
+| Test | **Test** mode + **Start** runs the set and puts it on load immediately — do not use. |
+| Screen dark | Power-save after idle in Stop/Reset; any button wakes it. |
+| Clear a fault | **Press Stop/Reset once** — entering Stop/Reset mode resets latched alarms (DSE 7320 MKII §5.2). Fix the cause first. While in Stop/Reset the set ignores every start request. |
 | Return to auto-start | **Auto** key; confirm LED. |
 | Switch the controller off | Open the breakers inside the controller panel. |
 

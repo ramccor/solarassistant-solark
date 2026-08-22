@@ -21,12 +21,13 @@ installer's notes; where a document gives no part number it says so rather than 
 
 | Item | Per year | Spec / part | For |
 |---|---|---|---|
-| **Engine oil** | **4 gal** — the manual gives two capacities for this engine: 2.5 gal / 9.7 L (spec table) and 13.3 qt / 12.6 L (engine page); buy for the larger and keep the rest for top-ups | **SAE 15W-40, API CI-4 or higher**, multigrade, from sealed containers (Patriot manual, "Recommended lube oil type") | May service |
-| **Oil filter** (spin-on) | 1 | **No part number in the manual** — get it from the dealer with the engine serial (Hyundai HDI DM03PG). Record it: ________ | May service |
-| **Primary fuel filter** with water separator | 1 + 1 spare on the shelf | **1.0 L single-bowl spin-on** (spec table). No part number in the manual — dealer. Record it: ________ | May service; emergency if fuel gels |
+| **Engine oil** | **4 gal** — the engine holds 12.6 L (3.3 gal) max; the rest is top-up | **SAE 10W-30 or 10W-40, API CJ-4 or CK-4 (low-ash)** — this is the **engine maker's** (Hyundai) spec and overrides the Wildcat manual's "15W-40 API CI-4": CI-4 is a high-ash grade that can damage the exhaust catalyst on this Tier 4 engine. 15W-40 is fine for viscosity if it is CJ-4/CK-4 | May service |
+| **Oil filter** (full-flow cartridge type per Hyundai) | 1 | No part number in either manual — dealer, quoting engine **DM03PG S/N [SERIAL]**. Record it: ________ | May service |
+| **Primary fuel filter** with water separator | 1 + 1 spare on the shelf | Wildcat: "1.0 L single-bowl spin-on"; Hyundai: "cartridge type" — look at the fitted one. No part number in either manual — dealer. Record it: ________ | May service; emergency if fuel gels |
 | **Secondary fuel filter** | 1 + 1 spare on the shelf | No part number in the manual — dealer. Record it: ________ | May service; emergency if fuel gels |
-| **Coolant** | 1 gal, for top-ups | **Long-life (LLC) or extended-life (ELC) coolant, MEG (ethylene-glycol) based for cold weather, always 50/50 with demineralised water** — never tap water, never water alone, never mixed with conventional green coolant (Patriot manual, "Recommend coolant"). Match whatever is in the system now — ask the dealer which one was filled | Top-ups at every walk-around |
+| **Coolant** | 1 gal for top-ups; a full change (engine 4.7 L + radiator, ≈ 3 gal premixed) every **3 years** if Hyundai LLC, **yearly** if general coolant | **Hyundai Doosan Infracore LLC, p/n 500201-00012 (3 L) or 500201-00011 (200 L)**, 45–50 % antifreeze, demineralised water only; or any LLC/ELC ethylene-glycol 50/50. Never tap water, never mixed types. Ask the dealer which was filled at the factory | Top-ups; 3-year change |
 | **Diesel anti-gel additive** | Enough to treat every fill from October to March — dose per the additive's label for a **100 gal** tank (spec table; the installer's note says 115 gal — treat for the larger to be safe) | Any diesel anti-gel for **ultra-low-sulfur diesel**; follow its label | Every winter fill |
+| **Hyundai fuel additive** | 1 bottle | **Hyundai Doosan Infracore p/n 500203-00127** — the engine manual recommends it whenever the fuel filter is changed and for fuel that has been stored a long time | May service; stored fuel |
 | **Dawn dishwashing liquid** | 1 bottle | — | April panel wash |
 | **Nitrile gloves, rags, waste-oil container** | 1 box, 1 bag, 1 (≥3 gal) | — | Service and walk-arounds |
 | **Log-book pages** | — | Table 38 of the Patriot manual, or a notebook | Every generator run |
@@ -41,7 +42,10 @@ specifications above. Get them once from the Wildcat/Patriot dealer, quoting:
 | Generator model | **PA0040D4KSXM** (Patriot 40 kW, diesel Tier 4, multi-volt, sound-attenuated, prime mobile) |
 | Generator serial | **[SERIAL]** |
 | Model year | **2025** |
-| Engine | Hyundai **HDI DM03PG** (engine serial on the block — write it here: ________) |
+| Engine | Hyundai **DM03PG, serial [SERIAL]**, product code LEG04 (from the build sheet) |
+| Alternator | Stamford **UCI224E1**, serial [SERIAL] |
+| Controller | Deep Sea **DSE 7320 MKII**, serial [SERIAL] |
+| Trailer | Helmuth **7K210SMBES**, VIN **[VIN]** |
 
 Write the part numbers in the blanks above, and they are on the shelf label from then on.
 
@@ -49,8 +53,8 @@ Write the part numbers in the blanks above, and they are on the shelf label from
 
 | Item | Qty | Spec / part | For |
 |---|---|---|---|
-| **Air-cleaner element** | 1 | Primary cylindrical dry-type element (Patriot manual, air system). No part number in the manual — dealer. Record it: ________ | Two-year service |
-| **Fan / alternator V-belt** | 1 (+ keep the old one as a breakdown spare if still sound) | Single V-belt driving fan, coolant pump and charging alternator. No part number in the manual — dealer. Record it: ________ | Two-year service |
+| **Air-cleaner element** | 1 | Primary cylindrical dry-type element. Hyundai: clean / replace **as required** (watch the restriction indicator); Wildcat: every 2 years. No part number in either manual — dealer. Record it: ________ | Two-year service, or sooner if the indicator pops |
+| **Fan / alternator V-belt** | 1 spare on the shelf | Auto-tensioner belt drive. Hyundai: inspect yearly, **replace at 3,000 h or 3 years**; Wildcat: 2 years. No part number in either manual — dealer. Record it: ________ | Three-year replacement; breakdown spare |
 | **Radiator and heater hoses, clamps** | as found worn — have the dealer quote at service time | No part numbers in the manual — dealer | Two-year service |
 | **Generator starting battery** | check yearly; replace at 3–5 years or when it fails a load test | **12 V, 900 CCA minimum**, one battery, negative ground (spec table). Match the case size and terminal layout of the one fitted — note its group size here: ________ | Cold-weather starts |
 

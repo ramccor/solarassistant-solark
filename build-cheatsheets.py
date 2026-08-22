@@ -46,6 +46,9 @@ p > em:only-child { display: block; font-size: 7.8pt; color: #444; text-align: c
 WIDTHS = {
     "cheat-gen-table37.png": 6.0,
     "cheat-gen-dse-controller.png": 3.2,
+    "cheat-gen-dse7320-controller.png": 3.6,
+    "cheat-gen-build-sheet.png": 3.4,
+    "cheat-gen-hyundai-inspection-table.png": 5.2,
     "cheat-solark-force-charge-steps.png": 5.4,
     "cheat-pytes-led-table.png": 4.6,
     "cheat-pytes-solark-comm-cable.png": 3.4,

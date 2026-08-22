@@ -81,15 +81,17 @@ its service is done **on the calendar**, not on the hour meter.
 
 ### May
 
-- [ ] **Generator annual service** (the Patriot manual's "every 250 hours or 1 year" items — done yearly here because the hours never get there). Do it in spring so the generator is fresh for winter. *If you have not been shown this, have the dealer or a diesel mechanic do it; the list is for them too.*
+- [ ] **Generator annual service** (the Patriot manual's "every 250 hours or 1 year" items and the Hyundai engine manual's "500 hours or 1 year" items — done yearly here because the hours never get there). Do it in spring so the generator is fresh for winter. 
   - Change the **engine oil and oil filter**
-  - Replace the **primary and secondary fuel filters**
-  - Check and adjust the **fan belt**
+  - Replace the **primary and secondary fuel filters**; add the Hyundai fuel additive
+  - Inspect the **fan belt** (auto-tensioner — no adjustment; replace at 3 years)
+  - Check the **coolant** level and strength with a tester; replace every 3 years (Hyundai LLC) or yearly (other coolant)
   - Clean the **centrifugal oil filter**
+  - Check the **air-cleaner restriction indicator**; replace the element if it has popped
   - Check and clean the **radiator fins**
   - Write it in the log (Table 38)
 
-  **You will need:** engine oil — the 40 kW HDI DM03PG engine holds **2.5 gal / 9.7 L**, grade per the Patriot manual; oil filter; primary and secondary fuel filters (part: see Patriot manual parts list / dealer); drain pan of at least 3 gal; funnel; rags; socket set and filter wrench; gloves; a sealed container to take the old oil for recycling.
+  **You will need:** engine oil — **SAE 10W-30/40, API CJ-4 or CK-4 low-ash** (engine maker's spec; not CI-4), 4 gal for a 12.6 L fill plus top-ups; coolant tester; Hyundai fuel additive 500203-00127; oil filter; primary and secondary fuel filters (part: see Patriot manual parts list / dealer); drain pan of at least 3 gal; funnel; rags; socket set and filter wrench; gloves; a sealed container to take the old oil for recycling.
 
 - [ ] **Every second year, add the "500 hours or 2 years" items:** air-cleaner element, replace the belt, check hoses and clamps and replace any that are soft or cracked, valve clearance, fasteners, engine mounts, starter, charging alternator, water pump, thermostat. **You will need:** air-cleaner element, fan belt (part: see Patriot manual parts list / dealer); the rest is inspection and is dealer/mechanic work.
 - [ ] **Load-test the generator.** From the inverter: ⚙ Settings → Battery Setup → Charge tab → tick **Gen Charge** and **Gen Force** → OK. **You should see** *Gen Signal* within 2 minutes, the generator start, and after 1–3 minutes the batteries charging. Let it run 30 minutes with normal house loads on. Then untick Gen Force, wait for Gen Signal to drop, and confirm the generator controller shows **Auto**. *(Generator runbook.)*
@@ -230,7 +232,7 @@ generator and the inverters are, labelled.
 
 ## Stop and call for help when…
 
-- The trailer has to be towed and you do not have the trailer and axle manufacturer's manuals — **Helmuth Precision Trailer, Millersburg IN, (574) 642-3174**, with the VIN from the tongue plate. Bearing, brake and lug-torque rules are theirs, not the Patriot manual's.
+- The trailer has to be towed and you do not have the trailer and axle manufacturer's manuals — **Helmuth Precision Trailer, Millersburg IN, (574) 642-3174** — trailer model **7K210SMBES, VIN [VIN]** (from the build sheet). Bearing, brake and lug-torque rules are theirs, not the Patriot manual's.
 - The Monday generator exercise did not run and you cannot see why.
 - A generator fault will not clear, or *Start Failure* shows twice.
 - A battery pack reads differently from the others in June's check.
