@@ -37,6 +37,7 @@ and call for help.
 | A panel is cracked or damaged | **Solar panels** page, Procedure 5 (call first) |
 | It is spring or autumn and the panels need tilting | **Solar panels** page, Procedure 3; **Calendar** page |
 | Routine upkeep — what to do this month | **Calendar** page |
+| Shopping for the year, or checking the shelf before a service | **Stock list** page |
 
 ## The pages
 
@@ -47,6 +48,7 @@ and call for help.
 | Inverter failed — one inverter down, house still has some power | `cheatsheet-inverter-failure` |
 | Solar panels — cleaning, snow, tilt, replacing a panel | `cheatsheet-array-maintenance` |
 | Maintenance calendar — each month, and what to keep on hand | `cheatsheet-maintenance-calendar` |
+| Annual stock list — parts, fluids and supplies to buy each year | `cheatsheet-stock-list` |
 | Technician appendix — reference tables, specs and technician-only procedures (not needed by end users) | `cheatsheet-99-technician-appendix` |
 
 ## Who to call

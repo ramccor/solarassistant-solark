@@ -84,6 +84,7 @@ ORDER = [
     "cheatsheet-inverter-failure.md",
     "cheatsheet-array-maintenance.md",
     "cheatsheet-maintenance-calendar.md",
+    "cheatsheet-stock-list.md",
     "cheatsheet-99-technician-appendix.md",
 ]
 
@@ -144,6 +145,7 @@ if __name__ == "__main__":
         "cheatsheet-inverter-failure": "Inverter failed",
         "cheatsheet-array-maintenance": "Solar panels",
         "cheatsheet-maintenance-calendar": "Maintenance calendar",
+        "cheatsheet-stock-list": "Annual stock list",
         "cheatsheet-99-technician-appendix": "Technician appendix",
     }
     for f, (pdf, n) in zip(others, built):

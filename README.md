@@ -49,6 +49,7 @@ want them locally; they are not tracked. Figures clipped from the source manuals
 | [Inverter failed](cheatsheet-inverter-failure.md) | Which one failed, ordered restart, running on one inverter, master failure and promotion (installer-gated) |
 | [Solar panels](cheatsheet-array-maintenance.md) | Wash, snow/ice, seasonal tilt, MPPT at 0 V, panel replacement, storm check |
 | [Maintenance calendar](cheatsheet-maintenance-calendar.md) | Month-by-month tasks with parts lists, the mid-October generator inlet check, stock to keep on hand |
+| [Annual stock list](cheatsheet-stock-list.md) | Parts, fluids and supplies per year, every-second-year items, one-time tools and spares, fuel estimate, when to buy |
 | [Technician appendix](cheatsheet-99-technician-appendix.md) | The reference material behind each page — setpoints, fault codes, specs, service parts, technician-only procedures — split out so the end-user binder stays thin |
 
 ## Site-specific notes (not for distribution)

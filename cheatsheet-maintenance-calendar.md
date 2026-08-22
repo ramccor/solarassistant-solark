@@ -163,8 +163,9 @@ its service is done **on the calendar**, not on the hour meter.
 
 ## Stock to keep on the shelf
 
-Only items the source documents call for. Keep them where the generator and the
-inverters are, labelled.
+The full list with yearly quantities and when to buy is on the **Annual stock list**
+page. Short version — only items the source documents call for; keep them where the
+generator and the inverters are, labelled.
 
 | Item | Quantity | Used for |
 |---|---|---|
