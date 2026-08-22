@@ -34,9 +34,16 @@ installer's notes; where a document gives no part number it says so rather than 
 ### Where the part numbers are
 
 The Patriot O&M manual lists no filter, belt or element part numbers — only the
-specifications above. Get them once from the Wildcat/Patriot dealer using the **engine
-serial** (Hyundai HDI DM03PG) and the **generator serial** from the nameplate, write them in
-the blanks above, and they are on the shelf label from then on.
+specifications above. Get them once from the Wildcat/Patriot dealer, quoting:
+
+| | |
+|---|---|
+| Generator model | **PA0040D4KSXM** (Patriot 40 kW, diesel Tier 4, multi-volt, sound-attenuated, prime mobile) |
+| Generator serial | **[SERIAL]** |
+| Model year | **2025** |
+| Engine | Hyundai **HDI DM03PG** (engine serial on the block — write it here: ________) |
+
+Write the part numbers in the blanks above, and they are on the shelf label from then on.
 
 ## B. Bought every second year (next due: add two years to the last 500 h service)
 

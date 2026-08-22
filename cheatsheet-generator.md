@@ -10,6 +10,11 @@ generator is the towable diesel set outside.
 
 > **⚠ STOP — read before touching anything**
 >
+> - **Never touch the rotary Voltage Selector Switch inside the generator enclosure.** This
+>   set (model PA0040D4KSXM) has a multi-voltage selector; it is set to **120/240 V
+>   single-phase** for this site and must stay there. Moving it while running stops the
+>   engine; moving it when stopped would feed the wrong voltage to the inverters. Only the
+>   installer or generator dealer changes it, with the battery isolator switched off.
 > - **Carbon monoxide kills.** The generator only ever runs outdoors, exhaust pointing away from doors, windows and air intakes. Never run a portable generator in the garage, shop or under a porch — not even with the door open.
 > - **Never put the generator's controller in Manual and walk away.** In Manual it will not stop itself. Put it back in **Auto** before you leave.
 > - **Never stop the generator while the inverters are still pulling power from it.** Turn charging off on the inverter screen first, wait for "Gen Signal" to go out, then stop the generator.
