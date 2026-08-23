@@ -212,7 +212,7 @@ MPPT — use it to match the reading to the right combiner breaker.
 
 | Who | Contact |
 |---|---|
-| Installer — [INSTALLER], Mainstream Green Solutions, Lexington TN | (731) 697-1665 · [INSTALLER-EMAIL] · www.mainstreamgreensolutions.com |
+| **Installer — Mainstream Green Solutions**, Lexington TN | (731) 697-1665 · www.mainstreamgreensolutions.com |
 | Sol-Ark Technical Support (inverters) | 7 days a week, not 24 h — support@sol-ark.com |
 
 ## Technical detail

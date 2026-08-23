@@ -52,12 +52,12 @@ want them locally; they are not tracked. Figures clipped from the source manuals
 | [Annual stock list](cheatsheet-stock-list.md) | Parts, fluids and supplies per year, every-second-year items, one-time tools and spares, fuel estimate, when to buy |
 | [Technician appendix](cheatsheet-99-technician-appendix.md) | The reference material behind each page — setpoints, fault codes, specs, service parts, technician-only procedures — split out so the end-user binder stays thin |
 
-## Site-specific notes (not for distribution)
+## Site-specific information
 
-[site-[SITE].md](site-[SITE].md) holds the as-built values, datasheet figures, applied
-SolarAssistant settings and the PVGIS tilt analysis for one particular site. It contains
-that site's coordinates and hostname, is not part of the guide proper, and is not
-referenced from either slide deck. Leave it out when handing the guide to an installer.
+Serial numbers, the trailer VIN, site coordinates, the SolarAssistant address and the
+named installer contact are deliberately **not** in this repository. They live in the
+site record in the private `Farm-Maintenance` repository, alongside the farm equipment
+runbook. This repository is safe to hand to an installer as is.
 
 ## Presentation deck
 

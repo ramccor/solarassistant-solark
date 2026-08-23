@@ -163,15 +163,14 @@ then back off 10–20 % for loads and governor headroom. Portable: ~50 % of gene
 capacity — e.g. 12 kW → ~6 kW → ~120 A DC total → **60 A per inverter** on two inverters.
 ~20 A × ~50 V ≈ 1 kW per inverter.
 
-#### Generator — Wildcat Patriot 40 kW, model PA0040D4KSXM, serial [SERIAL]
+#### Generator — Wildcat Patriot 40 kW, model PA0040D4KSXM
 
-![Build Specific Data Sheet for this unit](images/cheat-gen-build-sheet.png)
-*The unit's build sheet (Wildcat Power Gen). Where this disagrees with the generic Patriot manual, the build sheet and the component manuals win. Note the controller is a DSE 7320 MKII and the engine is a Hyundai DM03PG (LEG04).*
+*The unit's Build Specific Data Sheet (serials, VIN) is held in the site record, not here.*
 
-**As built:** engine Hyundai **DM03PG S/N [SERIAL]** (product code LEG04, EPA family
-SDICL03.4LEB/LED MY2025; EGR + DOC, **no SCR / no DEF**); alternator Stamford
-**UCI224E1 S/N [SERIAL]**; controller **DSE 7320 MKII S/N [SERIAL]**; canopy 4H.6182;
-trailer Helmuth **7K210SMBES, VIN [VIN]**; factory completed 2025-07-31.
+**As built:** engine Hyundai **DM03PG** (product code LEG04, EPA family SDICL03.4LEB/LED
+MY2025; EGR + DOC, **no SCR / no DEF**); alternator Stamford **UCI224E1**; controller
+**DSE 7320 MKII**; canopy 4H.6182; trailer Helmuth **7K210SMBES**; factory completed
+2025-07-31. Serial numbers and the trailer VIN are in the site record.
 
 **Ratings (single-phase 120/240 V):** 36 kW prime, **150 A** per leg, 50 kVA nameplate.
 Derate 1.5 % per 10 °F above 77 °F. Fuel (Patriot manual): **3.6 gal/h full load, 2.8 at
@@ -179,7 +178,7 @@ Derate 1.5 % per 10 °F above 77 °F. Fuel (Patriot manual): **3.6 gal/h full lo
 the higher. Control panel inside the enclosure behind the **left rear door**:
 control-supply switch, DSE controller, MCCB, emergency stop.
 
-**Where the component manuals override the Patriot manual** (full table on the site page):
+**Where the component manuals override the Patriot manual** (full table in the site record):
 
 | Item | Patriot manual | Hyundai / DSE / Stamford manual — **use this** |
 |---|---|---|

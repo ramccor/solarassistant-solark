@@ -145,7 +145,7 @@ the packs.
 
 | Who | For what | Contact |
 |---|---|---|
-| **Installer — [INSTALLER], Mainstream Green Solutions**, Lexington TN | First call for anything on this page | **(731) 697-1665** · [INSTALLER-EMAIL] · www.mainstreamgreensolutions.com |
+| **Installer — Mainstream Green Solutions**, Lexington TN | First call for anything on this page | **(731) 697-1665** · www.mainstreamgreensolutions.com |
 | **Sol-Ark Technical Support** | Inverter alarms, lockouts, settings | 7 days a week (not 24 hours) — support@sol-ark.com |
 | **Pytes (battery maker)** | A pack that will not recover | ess_support@pytesgroup.com |
 

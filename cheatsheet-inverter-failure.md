@@ -246,7 +246,7 @@ This is the installer's job. What to expect, so you can check it was done:
 
 | Who | When | Contact |
 |---|---|---|
-| Installer — [INSTALLER], Mainstream Green Solutions, Lexington TN | First call for anything on this page; replacement and promotion work | **(731) 697-1665** · [INSTALLER-EMAIL] · www.mainstreamgreensolutions.com |
+| **Installer — Mainstream Green Solutions**, Lexington TN | First call for anything on this page; replacement and promotion work | **(731) 697-1665** · www.mainstreamgreensolutions.com |
 | Sol-Ark Technical Support | Fault codes, settings, walking you through the screens | 7 days a week (not 24 h) — support@sol-ark.com |
 
 ---

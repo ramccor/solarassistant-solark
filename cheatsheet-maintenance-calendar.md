@@ -232,7 +232,7 @@ generator and the inverters are, labelled.
 
 ## Stop and call for help when…
 
-- The trailer has to be towed and you do not have the trailer and axle manufacturer's manuals — **Helmuth Precision Trailer, Millersburg IN, (574) 642-3174** — trailer model **7K210SMBES, VIN [VIN]** (from the build sheet). Bearing, brake and lug-torque rules are theirs, not the Patriot manual's.
+- The trailer has to be towed and you do not have the trailer and axle manufacturer's manuals — **Helmuth Precision Trailer, Millersburg IN, (574) 642-3174** — trailer model **7K210SMBES**; VIN in the site record. Bearing, brake and lug-torque rules are theirs, not the Patriot manual's.
 - The Monday generator exercise did not run and you cannot see why.
 - A generator fault will not clear, or *Start Failure* shows twice.
 - A battery pack reads differently from the others in June's check.
@@ -243,7 +243,7 @@ generator and the inverters are, labelled.
 
 | Who | Contact |
 |---|---|
-| Installer — [INSTALLER], Mainstream Green Solutions, Lexington TN | (731) 697-1665 · [INSTALLER-EMAIL] · www.mainstreamgreensolutions.com |
+| **Installer — Mainstream Green Solutions**, Lexington TN | (731) 697-1665 · www.mainstreamgreensolutions.com |
 | Sol-Ark Technical Support (inverters) | 7 days a week, not 24 h — support@sol-ark.com |
 | Generator service | Wildcat / Patriot dealer — number on the generator's nameplate |
 | Trailer — Helmuth Precision Trailer, Millersburg IN | Trailer and axle manuals, genuine trailer parts | (574) 642-3174 |

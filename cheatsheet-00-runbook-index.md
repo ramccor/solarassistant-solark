@@ -55,7 +55,7 @@ and call for help.
 
 | Who | When | Contact |
 |---|---|---|
-| **Installer — [INSTALLER], Mainstream Green Solutions**, Lexington TN | First call for anything on these pages | (731) 697-1665 · [INSTALLER-EMAIL] · www.mainstreamgreensolutions.com |
+| **Installer — Mainstream Green Solutions**, Lexington TN | First call for anything on these pages | (731) 697-1665 · www.mainstreamgreensolutions.com |
 | **Sol-Ark Technical Support** | Inverter fault codes, settings | support@sol-ark.com — 7 days a week, not 24 h |
 | **Pytes** (battery maker) | A pack that will not wake after charging | ess_support@pytesgroup.com |
 | **Generator dealer** | Engine faults that will not clear | Number on the generator nameplate |
@@ -72,4 +72,4 @@ and call for help.
 | Generator control panel (DSE) | Inside the generator enclosure, **left rear door** |
 | Generator 120 V inlet (sump heater + battery charger) | Power-panel door on the generator |
 | Portable generator inlet | 50 A outdoor receptacle (feeds the inverters' GEN inputs) |
-| SolarAssistant | `https://[SOLARASSISTANT-HOST]` |
+| SolarAssistant | web address — see the **site record** (private Farm-Maintenance repository) |

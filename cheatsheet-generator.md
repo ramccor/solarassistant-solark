@@ -184,7 +184,7 @@ you start so the generator is never left half-serviced.
 
 | Who | For | Contact |
 |---|---|---|
-| **Installer** — [INSTALLER], Mainstream Green Solutions, Lexington TN | First call for anything on this page | **(731) 697-1665** · [INSTALLER-EMAIL] · www.mainstreamgreensolutions.com |
+| **Installer — Mainstream Green Solutions**, Lexington TN | First call for anything on this page | **(731) 697-1665** · www.mainstreamgreensolutions.com |
 | **Sol-Ark Technical Support** | Inverter screens, codes, settings | 7 days a week (not 24 h) — support@sol-ark.com |
 | **Pytes** | Battery packs | ess_support@pytesgroup.com |
 | **Generator** — Wildcat / Patriot dealer | Engine, controller, service | Number on the generator's nameplate |

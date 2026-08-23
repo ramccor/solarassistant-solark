@@ -22,7 +22,7 @@ installer's notes; where a document gives no part number it says so rather than 
 | Item | Per year | Spec / part | For |
 |---|---|---|---|
 | **Engine oil** | **4 gal** — the engine holds 12.6 L (3.3 gal) max; the rest is top-up | **SAE 10W-30 or 10W-40, API CJ-4 or CK-4 (low-ash)** — this is the **engine maker's** (Hyundai) spec and overrides the Wildcat manual's "15W-40 API CI-4": CI-4 is a high-ash grade that can damage the exhaust catalyst on this Tier 4 engine. 15W-40 is fine for viscosity if it is CJ-4/CK-4 | May service |
-| **Oil filter** (full-flow cartridge type per Hyundai) | 1 | No part number in either manual — dealer, quoting engine **DM03PG S/N [SERIAL]**. Record it: ________ | May service |
+| **Oil filter** (full-flow cartridge type per Hyundai) | 1 | No part number in either manual — dealer, quoting the engine serial (site record). Record it: ________ | May service |
 | **Primary fuel filter** with water separator | 1 + 1 spare on the shelf | Wildcat: "1.0 L single-bowl spin-on"; Hyundai: "cartridge type" — look at the fitted one. No part number in either manual — dealer. Record it: ________ | May service; emergency if fuel gels |
 | **Secondary fuel filter** | 1 + 1 spare on the shelf | No part number in the manual — dealer. Record it: ________ | May service; emergency if fuel gels |
 | **Coolant** | 1 gal for top-ups; a full change (engine 4.7 L + radiator, ≈ 3 gal premixed) every **3 years** if Hyundai LLC, **yearly** if general coolant | **Hyundai Doosan Infracore LLC, p/n 500201-00012 (3 L) or 500201-00011 (200 L)**, 45–50 % antifreeze, demineralised water only; or any LLC/ELC ethylene-glycol 50/50. Never tap water, never mixed types. Ask the dealer which was filled at the factory | Top-ups; 3-year change |
@@ -40,12 +40,12 @@ specifications above. Get them once from the Wildcat/Patriot dealer, quoting:
 | | |
 |---|---|
 | Generator model | **PA0040D4KSXM** (Patriot 40 kW, diesel Tier 4, multi-volt, sound-attenuated, prime mobile) |
-| Generator serial | **[SERIAL]** |
+| Generator serial | see the **site record** (private Farm-Maintenance repository) |
 | Model year | **2025** |
-| Engine | Hyundai **DM03PG, serial [SERIAL]**, product code LEG04 (from the build sheet) |
-| Alternator | Stamford **UCI224E1**, serial [SERIAL] |
-| Controller | Deep Sea **DSE 7320 MKII**, serial [SERIAL] |
-| Trailer | Helmuth **7K210SMBES**, VIN **[VIN]** |
+| Engine | Hyundai **DM03PG**, product code LEG04; serial — see the **site record** (private Farm-Maintenance repository) |
+| Alternator | Stamford **UCI224E1**; serial — see site record |
+| Controller | Deep Sea **DSE 7320 MKII**; serial — see site record |
+| Trailer | Helmuth **7K210SMBES**; VIN — see site record |
 
 Write the part numbers in the blanks above, and they are on the shelf label from then on.
 
@@ -108,7 +108,7 @@ than a year without a stabiliser — check the additive's label for both.
 
 | Who | For | Contact |
 |---|---|---|
-| Installer — [INSTALLER], Mainstream Green Solutions, Lexington TN | Panel and connector parts, force-charger model, anything solar or battery | (731) 697-1665 · [INSTALLER-EMAIL] · www.mainstreamgreensolutions.com |
+| **Installer — Mainstream Green Solutions**, Lexington TN | Panel and connector parts, force-charger model, anything solar or battery | (731) 697-1665 · www.mainstreamgreensolutions.com |
 | Generator — Wildcat / Patriot dealer | Filters, belts, elements, battery, part numbers | Number on the generator's nameplate |
 | Pytes | Battery questions | ess_support@pytesgroup.com |
 
