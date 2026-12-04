@@ -37,6 +37,9 @@ generator is the towable diesel set outside.
 | It is autumn or the first cold night is coming | **Procedure 6** — cold-weather checks |
 | Monday morning the generator ran for 20 minutes on its own | **Normal.** That is its weekly self-test. |
 | Generator has stopped and its screen says **"Bund Switch"** (or "Fuel Tank Bund Level High") | **Procedure 7** — liquid in the base |
+| Any other message on the generator screen: **Fuel Level Low**, **DC Battery Low Voltage**, **Charge Alt Failure**, **Water in Fuel**, **ECU Amber**, **ECU Red**, **ECU Data Fail** | **Procedure 8** — fault messages |
+| Generator stopped by itself with **no message** on the screen | **Procedure 8**, last two rows |
+| The tank ran dry and the generator cranks but will not start after refuelling | **Procedure 9** — prime the fuel system |
 
 ## Procedure 1 — Make the generator run and charge the batteries now
 
@@ -209,11 +212,51 @@ wet-dry vacuum is quicker); a clean white rag; nitrile gloves; a bag for oily ra
 - [ ] **Step 9.** Run the generator to prove it: do **Procedure 1**. Let it run **at least 15 minutes**. **If "Bund Switch" comes back →** stop it (Procedure 4) and call. Liquid is still getting in, or the switch is faulty.
 - [ ] **Step 10.** Before you leave, check once more that **every door is shut and latched**. Lock them if you have the key.
 
+## Procedure 8 — Other messages on the generator screen
+
+Read the message on the generator's control box (behind the controller door at the rear)
+and find it in the table. **"Safe to reset?"** tells you whether you may press **Stop/Reset**
+once and then **Auto** after doing what the table says. **No** means leave it as it is and call.
+
+| Message on screen | What it means | What you do | Safe to reset? |
+|---|---|---|---|
+| **Fuel Level Low** | The diesel tank is nearly empty. Next comes "Start Failure", and an empty tank lets air into the fuel lines. | Refuel now (off-road farm diesel; add anti-gel from October to March). **If it ran dry →** also do **Procedure 9** before it will start. | **Yes**, after refuelling |
+| **DC Battery Low Voltage** | The generator's own 12 V starting battery is low. Soon it will not crank. | Check the **120 V cord** on the power-panel door is plugged in and the outlet is live. Check the **Battery Tender** clips are on and its lamp is lit (Procedure 6). Leave it on charge a few hours. | **Yes**, once the charger is back on. **If it comes back within a day →** call: the battery is probably worn out. |
+| **Charge Alt Failure** | The engine's own small alternator (which charges its starting battery while running) has stopped charging. Usually the **V-belt** (the rubber drive belt at the front of the engine) is loose or broken. The same belt can drive the cooling, so the engine may soon overheat. | Stop the generator (**Procedure 4**). When it is cool and you have unclipped the battery **NEG** cable (top of this page), open the **left front door** and look at the belt. **If it is loose, cracked or missing →** call. Do not run it. | **No.** Call. |
+| **Water in Fuel** (or the fuel-filter warning lamp) | Water has collected in the bowl under the fuel filter. Left there, it reaches the engine and stops it. | Drain the **fuel/water separator** bowl as in Procedure 6 (right front door) until clean diesel runs, then close the drain. Catch it in your container. | **Yes**, after draining. **If it comes back within a week →** water is in the tank. Call the fuel supplier and the dealer. |
+| **ECU Amber** | The engine's own computer has found a problem that is not yet dangerous. | Write down the message and any code number shown on the screen. The generator may keep running. Call the dealer within a day or two. | **Yes**, once, if it stopped. If it comes back, leave it and call. |
+| **ECU Red** | The engine's computer has found a serious problem and has stopped, or will stop, the engine. | Write down the message and any code number. | **No.** Call. |
+| **ECU Data Fail** | The control box has lost contact with the engine's computer. Often a loose plug or wet wiring, especially after rain. | Check the controller door was shut. If anything inside is wet, let it dry first (as in Procedure 7, Step 3). | **Yes**, once, when dry. If it comes back, call. |
+| **No message.** Engine stopped while someone had the **power-panel door** (lower rear door) open | Normal. A safety switch inside that door stops the engine whenever the door is opened while running. | Shut the power-panel door. Do not go into that panel. | Press **Auto**. Start it again from the inverter (Procedure 1). |
+| **No message.** Engine stopped after someone touched the **Voltage Selector Switch** (right rear door) | The switch stops the engine if it is moved while running, and the wrong position feeds the wrong voltage to the inverters. | **Do not try to put it back yourself** and do not restart. | **No.** Call the installer. |
+
+## Procedure 9 — Refuelled after it ran dry: prime the fuel system
+
+When the tank runs empty, air gets into the fuel lines. The engine cranks but will not fire
+until you push the air out. This is called **priming**. Takes about 10 minutes.
+
+**You will need:** an open container or tray to catch fuel; clean rags; nitrile gloves; a
+screwdriver or spanner to fit the bleed screw on the fuel filter; a flashlight.
+
+> **⚠ WARNING:** Diesel is a fire risk. No smoking, no flames, no sparks near the generator while you prime it. Wipe up every spill.
+
+- [ ] **Step 1.** Fill the tank with diesel. Check the controller is in **Stop/Reset** (its lamp lit), so it cannot start on its own while you work.
+- [ ] **Step 2.** Open the **right front door**. Find the **fuel filter** (a canister with a small hand pump built into it). Put the container under it.
+- [ ] **Step 3.** **Loosen** the small **bleed screw** on the side of the fuel filter, a turn or two. Do not take it all the way out.
+- [ ] **Step 4.** Turn on the **control-panel DC supply switch** (behind the controller door) if it is off. The electric fuel feed pump runs, and you hear it hum. **If there is no electric pump, or you cannot hear it →** push the **hand pump** on the filter up and down, again and again.
+- [ ] **Step 5.** Watch the bleed screw. **You should see** foamy diesel with air bubbles come out first, then a steady stream of clear diesel with **no bubbles**.
+- [ ] **Step 6.** As soon as the stream has no bubbles, **tighten the bleed screw** and wipe the filter dry.
+- [ ] **Step 7.** Press **Auto**. Start it from the inverter (Procedure 1). It should fire and run easily. **If it cranks but still will not start after two tries →** stop and call. Do not keep cranking: that flattens the starting battery.
+- [ ] **Step 8.** While it runs, look at the filter and its lines for drips. Wipe up any spilled fuel. Put the oily rags in a sealed bag.
+
 ## Stop and call for help when…
 
 - The generator shows **Low Oil Pressure**, **High Coolant Temperature**, **Over/Under Speed** or any alternator voltage/frequency fault.
 - "Start Failure" comes back after you have reset it once and fixed the obvious things.
 - You smell fuel, see smoke from anywhere but the exhaust, or see a leak.
+- **Charge Alt Failure**, **ECU Red**, or an **ECU Amber** or **ECU Data Fail** that comes back after one reset (Procedure 8).
+- Someone moved the **Voltage Selector Switch**.
+- The generator will not start after priming (Procedure 9).
 - **"Bund Switch"** and the liquid in the base is diesel, oil or coolant, or the fault will not clear with the base dry, or it comes back after a reset (Procedure 7).
 - The generator trips its breaker three times even after lowering Gen A.
 - The batteries are below **15 %** and you cannot get the generator to run — the inverters will shut the house down at about 15 %. Turn everything off that you can and call now, not later.

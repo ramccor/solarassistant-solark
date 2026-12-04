@@ -228,6 +228,31 @@ empty the base, press Stop/Reset once, put it back in Auto, then run it under lo
 No base-frame drain procedure in the Patriot manual. If it re-trips with the base dry, suspect
 the float or its wiring.
 
+**Other DSE messages covered by runbook Procedure 8** (DSE 7320 MKII §7 alarm tables;
+Patriot Table 56 troubleshooting chart; Hyundai DM03 Tier 4F O&M):
+
+| DSE text | DSE definition | Field action | Source |
+|---|---|---|---|
+| Fuel Level Low / Fuel Level Low Switch | *"engine fuel level had fallen below the Low Fuel Level Trip level"* | Refuel. If it ran dry: *"Refuel and the prime fuel system"* | DSE §7.3; Patriot Table 56 |
+| DC Battery Low Voltage | *"its DC supply voltage had fallen below"* the warning level | Restore 120 V inlet (built-in charger) / Battery Tender; load-test the battery if it recurs | DSE §7.3 |
+| Charge Alt Failure | *"output voltage of the charge alternator had fallen below the Charge Alternator Warning Trip level"* | V-belt loose/damaged → adjust or replace; else faulty alternator → Wildcat | DSE §7.3; Patriot Table 56 *Battery indicator lamp lit* |
+| Water in Fuel | ECU *"alerting that water in the fuel had been detected"* | Drain separator. Hyundai: if not drained, *"water may enter the fuel system and cause the engine to turn off"* | DSE §7.3; Hyundai DM03 O&M |
+| ECU Amber / ECU Red | Amber / Red fault condition received from the engine ECU (J1939 DTC) | Record SPN/FMI from the DSE display; Red = no reset | DSE §7 |
+| ECU Data Fail | Module not receiving data from the engine ECU (CAN link) | Check CAN connectors and moisture in the controller compartment | DSE §7 |
+| (no alarm) power-panel door opened while running | Door safety switch stops the engine | Close the door; restart | Patriot Table 7 item 8 |
+| (no alarm) Voltage Selection Switch moved while running | *"stops the engine via the controller"* | Installer to verify 120/240 V 1-ph position | Patriot Table 8 item 25 |
+
+**Priming** (Patriot *Procedure to prime the fuel system*, Figure 46): container under the
+filter → loosen bleed screw on the fuel filter → energise the electric feed pump with the
+control-panel DC supply (or stroke the hand pump built into the filter) → close the bleed
+screw when diesel flows without air → check banjo bolts and bleed screws tight → start and
+check for leaks.
+
+**Open question:** the DSE and Hyundai DM03 manuals both cover a DPF (diesel particulate
+filter; regeneration messages, *DPF Active*). The build sheet lists LEG04 = EGR + DOC only.
+Confirm with the dealer whether this engine has a DPF. If it does, add its regeneration
+messages to Procedure 8.
+
 **Starting battery:** kept up by (a) the generator's own automatic charger, fed with the
 **magnetic sump heater** (startable below 32 °F; 1000–1500 W) from the **120 V NEMA 5-15
 inlet** on the power-panel door, and/or (b) the external **Battery Tender Plus 12 V /
