@@ -175,8 +175,8 @@ MY2025; EGR + DOC, **no SCR / no DEF**); alternator Stamford **UCI224E1**; contr
 **Ratings (single-phase 120/240 V):** 36 kW prime, **150 A** per leg, 50 kVA nameplate.
 Derate 1.5 % per 10 °F above 77 °F. Fuel (Patriot manual): **3.6 gal/h full load, 2.8 at
 75 %, 2.0 at 50 %**; the Hyundai DM03 sheet gives 4.41 / 3.30 / 2.32 gal/h — budget with
-the higher. Control panel inside the enclosure behind the **left rear door**:
-control-supply switch, DSE controller, MCCB, emergency stop.
+the higher. Control panel inside the enclosure behind the **controller panel door at the rear** (Patriot Table 7 item 10; confirmed on site; the power-panel door directly below it, which holds all the output connections, has a safety switch that stops the engine if opened while running):
+control-supply switch, DSE controller, emergency stop, and the **MCCB**, which is the large black breaker to the right of the DSE (confirmed on site). The generic Patriot manual puts the MCCB inside the power panel and says it *"remains closed at all times"*. This unit differs: the MCCB is in the controller compartment. Output terminals, neutral and ground busbars are in the **power panel** directly below, which is live *"even if the generating set may not be running"*.
 
 **Where the component manuals override the Patriot manual** (full table in the site record):
 
@@ -215,6 +215,18 @@ stop timers.
 filter, flat starting battery. **Latching safety stops:** low oil pressure, high coolant
 temperature, over/under-speed, E-stop, alternator under/over-voltage or over-frequency —
 the Sol-Ark cannot clear them.
+
+**Bund Switch** (DSE text *"Fuel Tank Bund Level High — the module detected that the fuel
+tank bund level switch had activated"*, DSE 7320 MKII §7.3–7.5; Wildcat configures it as a
+shutdown). The Patriot has **two bund sensors** (Patriot manual Table 8 item 24 and *Fuel tank
+as per UL 142A*): one in the secondary containment around the UL 142A double-wall diesel tank,
+one in the enclosed base frame for coolant/lube-oil leaks. Either one shuts the set down. Both
+are float switches and cannot tell rainwater from a leak. **Site history:** tripped after a
+rainstorm with the controller panel door left open (Dec 2026). That was rain in the base, not
+a leak. Recovery: confirm the controller panel is dry, test the liquid (sheen, smell, colour),
+empty the base, press Stop/Reset once, put it back in Auto, then run it under load for 15 min.
+No base-frame drain procedure in the Patriot manual. If it re-trips with the base dry, suspect
+the float or its wiring.
 
 **Starting battery:** kept up by (a) the generator's own automatic charger, fed with the
 **magnetic sump heater** (startable below 32 °F; 1000–1500 W) from the **120 V NEMA 5-15

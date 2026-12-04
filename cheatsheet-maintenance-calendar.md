@@ -180,6 +180,7 @@ helper to check the lights, light grease for the coupler, wheel chocks.
 - [ ] **Hub oil seals / axle seals** not leaking.
 - [ ] **Lug nuts** all present and tight.
 - [ ] **Frame and cross-members**: no cracks, broken welds or holes.
+- [ ] **Every enclosure door shut, latched and locked**, the controller door most of all. Push on each one: it should not move. An open door lets rain into the base, and that stops the generator with a **"Bund Switch"** fault (generator page, Procedure 7).
 - [ ] **Mud flaps** mounted and undamaged.
 - [ ] **Drawbar / coupler**: tongue not cracked, safety cable good, coupler locks onto the ball/pintle. Lubricate the coupler lightly — **never hammer it**.
 - [ ] **Safety chains crossed** and hooked; **breakaway cable** to the tow vehicle frame, with slack to move but not so much it drags.

@@ -69,7 +69,7 @@ and call for help.
 | Battery pack lights and buttons | Front of each Pytes pack in the battery rack |
 | Solar DC wall disconnect | Exterior wall (single-line drawing is engraved beside it) |
 | Combiner boxes (solar breakers) | At the end of each array |
-| Generator control panel (DSE) | Inside the generator enclosure, **left rear door** |
+| Generator control panel (DSE) | Inside the generator enclosure, **controller door at the rear** (not the power-panel door below it, where the power cables connect) |
 | Generator 120 V inlet (sump heater + battery charger) | Power-panel door on the generator |
 | Portable generator inlet | 50 A outdoor receptacle (feeds the inverters' GEN inputs) |
 | SolarAssistant | web address — see the **site record** (private Farm-Maintenance repository) |

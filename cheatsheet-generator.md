@@ -36,6 +36,7 @@ generator is the towable diesel set outside.
 | The big generator is broken and you have a portable 240 V generator | **Procedure 5** — portable generator |
 | It is autumn or the first cold night is coming | **Procedure 6** — cold-weather checks |
 | Monday morning the generator ran for 20 minutes on its own | **Normal.** That is its weekly self-test. |
+| Generator has stopped and its screen says **"Bund Switch"** (or "Fuel Tank Bund Level High") | **Procedure 7** — liquid in the base |
 
 ## Procedure 1 — Make the generator run and charge the batteries now
 
@@ -64,9 +65,9 @@ The inverter has asked; the generator did not answer. The cause is almost always
 generator, and you can check it yourself.
 
 ![DSE 7320 MKII front panel — Stop/Reset, Manual, Test, Auto, Alarm Mute/Lamp Test, Start; Transfer to Mains and Transfer to Generator keys; four status LEDs](images/cheat-gen-dse7320-controller.png)
-*The generator's control box (behind the left rear door of the enclosure) is a **DSE 7320 MKII** — this unit's build sheet confirms it, even though the generic Wildcat manual shows a different model. Bottom row of six buttons, left to right: **Stop/Reset** (far left, the O symbol), **Manual** (second, the hand symbol), **Test** (third), **Auto** (fourth, printed AUTO), **Alarm mute / lamp test** (fifth, the bell symbol), **Start** (far right, the | symbol). A small lamp above each mode button lights to show which mode is selected. The two keys on the line above, at the far left and far right, are **Transfer to Mains** and **Transfer to Generator** — never press them. Faults show as text on the screen and on the four small lamps at the right of the screen.*
+*The generator's control box (behind the controller door at the rear of the enclosure) is a **DSE 7320 MKII** — this unit's build sheet confirms it, even though the generic Wildcat manual shows a different model. Bottom row of six buttons, left to right: **Stop/Reset** (far left, the O symbol), **Manual** (second, the hand symbol), **Test** (third), **Auto** (fourth, printed AUTO), **Alarm mute / lamp test** (fifth, the bell symbol), **Start** (far right, the | symbol). A small lamp above each mode button lights to show which mode is selected. The two keys on the line above, at the far left and far right, are **Transfer to Mains** and **Transfer to Generator** — never press them. Faults show as text on the screen and on the four small lamps at the right of the screen.*
 
-- [ ] **Step 1.** Go outside to the generator. Open the **left rear door**. Look at the control box. Read any message on its little screen and write it down (for example "Start Failure", "Low Oil Pressure", "Emergency Stop").
+- [ ] **Step 1.** Go outside to the generator. Open the **controller door** at the **rear** of the enclosure (not the power-panel door below it, where the power cables connect). Look at the control box. Read any message on its little screen and write it down (for example "Start Failure", "Low Oil Pressure", "Emergency Stop").
 - [ ] **Step 2.** Check the **Auto** light is on. **If it is not →** press the **Auto** button once. Its light comes on. Within a couple of minutes the generator cranks and starts. **Done — go back to Procedure 1, Step 5.**
 - [ ] **Step 3.** Check the large round **EMERGENCY STOP** mushroom button (the only big push-button on the panel; it is red) on the panel is **pulled out**, not pushed in. **If it was pushed in →** twist and pull it out, then press **Stop/Reset** once (its lamp lights and the fault message clears), then press **Auto**.
 - [ ] **Step 4.** If the screen says **"Start Failure"**: the engine tried several times and gave up, and it will **not try again until you reset it**. Before resetting, look for the reason:
@@ -86,7 +87,7 @@ This means you are asking the generator for more than it can give: charging curr
 whatever the house is using.
 
 - [ ] **Step 1.** Turn off big loads for now: water heater, electric heat or air conditioning, well pump if you can, clothes dryer, car charger, welder, shop tools.
-- [ ] **Step 2.** If the generator has stopped, go to it. If the screen shows a fault, hold **Stop/Reset** until it clears, press **Auto**. If its main breaker (the big black switch on the panel) has tripped, switch it fully off and back on.
+- [ ] **Step 2.** If the generator has stopped, go to it. If the screen shows a fault, press **Stop/Reset** once (the fault clears), then press **Auto**. **If the fault is "Bund Switch" →** go to Procedure 7 instead. If its main breaker has tripped, switch it fully off and then back on. It is the **big black switch behind the controller door, to the right of the control box**. **Never open the power-panel door** (the lower rear door, where the power cables connect). It is live even with the generator stopped, and you have no reason to go in there.
 - [ ] **Step 3.** On the master inverter: ⚙ Settings → **Battery Setup** → **Charge** tab. Find the number next to **Gen** in the **A** (amps) column. Write down what it is now.
 - [ ] **Step 4.** Lower that number by about a quarter (for example 100 → 75). Tap **OK**. Both inverters use this number, so the real charge rate is double what you type.
 - [ ] **Step 5.** Go back to the home screen. Within 1–3 minutes the generator power starts flowing again.
@@ -150,6 +151,7 @@ container (about 1 quart) for the water-separator drain; anti-gel additive for d
 - [ ] **Battery Tender lamp** on the starting battery is **steady** (= battery full and maintained; the legend printed on the tender calls this the float state, shown in green). **Flashing** = still charging — wait and check again later; the tender only tells the states apart by colour (red = charging, green = nearly full), so if you cannot see the difference treat any flashing as "not yet floated". **No light at all = problem** — check the clips and the plug.
 - [ ] Fuel level. Enough for a few days of running (it burns about 2–3.6 gallons an hour).
 - [ ] Controller in **Auto**, no fault message, emergency stop pulled out.
+- [ ] **Every enclosure door shut and latched, the controller door most of all.** Push on each door: it should not move. A door left open lets rain into the base, and that stops the generator with a **"Bund Switch"** fault (Procedure 7). **If a door will not stay latched →** wedge it shut for now and get the latch fixed.
 
 **Before each fill from October to March (or any fill that might still be in the tank by October):**
 
@@ -171,11 +173,48 @@ Book the installer or a diesel mechanic — see the Technician appendix (section
 yourself, the parts and fluids list is in the Technician appendix (section B); buy them before
 you start so the generator is never left half-serviced.
 
+## Procedure 7 — "Bund Switch": the generator stopped because there is liquid in its base
+
+The **bund** is the sealed tray built into the generator's base, there to catch anything
+that leaks. The generator has two float switches (a float that lifts when liquid collects
+under it): one in the space around the diesel tank and one in the base under the
+engine. When either one lifts, the generator shuts down and shows **"Bund Switch"**.
+It cannot tell a leak from rainwater. The usual cause is **rain getting in through a door
+left open**, most often the controller door, after a storm.
+
+The generator stays stopped and **will not restart, even when the inverter asks**, until
+you clear the liquid and reset it. Meanwhile the batteries are running down, so check them
+first.
+
+**You will need:** flashlight; old towels or a sponge and a bucket (a small hand pump or
+wet-dry vacuum is quicker); a clean white rag; nitrile gloves; a bag for oily rags.
+
+- [ ] **Step 1. Batteries first.** Look at the battery % on SolarAssistant or the master inverter. **If under about 20 % →** turn off big loads now (water heater, heat, air conditioning, well pump if you can, dryer, shop tools). **If the battery packs have shut themselves off →** they must be charged **within 12 hours** or the battery warranty is void: call the installer now and keep working through this page.
+- [ ] **Step 2.** At the generator, read the screen and write the message down. Leave the controller alone for now. **If the message is not "Bund Switch" or "Fuel Tank Bund Level High" →** use Procedure 2 instead.
+
+> **⚠ WARNING:** Do not reset or start the generator while anything inside the controller box is wet. Water on the controller or its wiring can short it out.
+
+- [ ] **Step 3.** Open the controller door. With the flashlight, look at the control box, its wiring and the terminal strips around it. **You should see** dry surfaces. **If anything is wet →** leave the door open to air it out on a dry day. Do not run the generator until everything is dry, then carry on from Step 4. Leave the 120 V cord plugged in.
+
+> **⚠ WARNING:** Before you reach into the enclosure, make sure the generator cannot start. Press **Stop/Reset** once (its lamp lights), and have someone unclip the battery cable marked **NEG** or **−** as described at the top of this page. Engine parts may still be hot if it stopped recently.
+
+- [ ] **Step 4.** Open the side doors and look into the base under the engine. **You should see** standing liquid. Dip the white rag in it.
+  - **Clear water, no smell, no rainbow sheen on the surface** → it is rain. Go to Step 5.
+  - **Smells of diesel, has an oily rainbow sheen, or is green, orange or pink (coolant) or brown/black (oil)** → it is a leak, not rain. **Stop here and call.** Do not reset the generator. Soak up what you can with rags into the bag, but do not run it.
+- [ ] **Step 5.** Soak, sponge or pump out the water until the base is dry. Also check around the diesel tank and make sure the **fuel filler cap** is closed and locked.
+- [ ] **Step 6.** Find out how the water got in. **You should see** a door that was open or not latched, usually the controller door. Shut and latch every door. Note in the fuel log which door it was.
+- [ ] **Step 7.** Reconnect the battery cable (then the Battery Tender clips). **Press Stop/Reset once.** **You should see** the "Bund Switch" message clear.
+  **If it will not clear →** the float is still lifted. Look again for water you missed, especially in corners. **If the base is dry and it still will not clear →** the switch is stuck or its wiring is wet. Call for help.
+- [ ] **Step 8.** Press **Auto**. Its lamp lights. **Do not skip this:** in Stop/Reset the generator ignores the inverter.
+- [ ] **Step 9.** Run the generator to prove it: do **Procedure 1**. Let it run **at least 15 minutes**. **If "Bund Switch" comes back →** stop it (Procedure 4) and call. Liquid is still getting in, or the switch is faulty.
+- [ ] **Step 10.** Before you leave, check once more that **every door is shut and latched**. Lock them if you have the key.
+
 ## Stop and call for help when…
 
 - The generator shows **Low Oil Pressure**, **High Coolant Temperature**, **Over/Under Speed** or any alternator voltage/frequency fault.
 - "Start Failure" comes back after you have reset it once and fixed the obvious things.
 - You smell fuel, see smoke from anywhere but the exhaust, or see a leak.
+- **"Bund Switch"** and the liquid in the base is diesel, oil or coolant, or the fault will not clear with the base dry, or it comes back after a reset (Procedure 7).
 - The generator trips its breaker three times even after lowering Gen A.
 - The batteries are below **15 %** and you cannot get the generator to run — the inverters will shut the house down at about 15 %. Turn everything off that you can and call now, not later.
 - Any inverter has its indicator labelled **Alarm** lit and the screen shows a code you do not understand.

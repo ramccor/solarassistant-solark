@@ -153,7 +153,7 @@ batteries can run all the way down** with nothing to stop it. Do not wait until 
 
 - [ ] Write down the current battery % from SolarAssistant or the survivor's screen. Below
       about **20 %** you have very little time.
-- [ ] Go to the generator. Open the **left rear door**. On the **DSE** controller panel,
+- [ ] Go to the generator. Open the **controller door** at the **rear** of the enclosure (not the power-panel door below it, where the power cables connect). On the **DSE** controller panel,
       press the **Manual** mode key (second from left on the bottom row; the small
       indicator beside it comes on), then press the **Start** key (far right of the bottom
       row) once. It cranks and should run within a few seconds.
