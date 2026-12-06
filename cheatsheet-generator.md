@@ -36,6 +36,7 @@ generator is the towable diesel set outside.
 | The big generator is broken and you have a portable 240 V generator | **Procedure 5** — portable generator |
 | It is autumn or the first cold night is coming | **Procedure 6** — cold-weather checks |
 | Monday morning the generator ran for 20 minutes on its own | **Normal.** That is its weekly self-test. |
+| Generator has stopped and its screen says **"Emergency Stop"** | **Procedure 2, Step 3** — there are **two** emergency-stop buttons; check both |
 | Generator has stopped and its screen says **"Bund Switch"** (or "Fuel Tank Bund Level High") | **Procedure 7** — liquid in the base |
 | Any other message on the generator screen: **Fuel Level Low**, **DC Battery Low Voltage**, **Charge Alt Failure**, **Water in Fuel**, **ECU Amber**, **ECU Red**, **ECU Data Fail** | **Procedure 8** — fault messages |
 | Generator stopped by itself with **no message** on the screen | **Procedure 8**, last two rows |
@@ -72,7 +73,12 @@ generator, and you can check it yourself.
 
 - [ ] **Step 1.** Go outside to the generator. Open the **controller door** at the **rear** of the enclosure (not the power-panel door below it, where the power cables connect). Look at the control box. Read any message on its little screen and write it down (for example "Start Failure", "Low Oil Pressure", "Emergency Stop").
 - [ ] **Step 2.** Check the **Auto** light is on. **If it is not →** press the **Auto** button once. Its light comes on. Within a couple of minutes the generator cranks and starts. **Done — go back to Procedure 1, Step 5.**
-- [ ] **Step 3.** Check the large round **EMERGENCY STOP** mushroom button (the only big push-button on the panel; it is red) on the panel is **pulled out**, not pushed in. **If it was pushed in →** twist and pull it out, then press **Stop/Reset** once (its lamp lights and the fault message clears), then press **Auto**.
+- [ ] **Step 3.** The generator has **two** red **EMERGENCY STOP** buttons. Pressing either one stops the engine and shows the same **"Emergency Stop"** message on the screen. Check both of them:
+  - [ ] **Button 1, on the control panel:** the large round mushroom button behind the controller door. It is the only big push-button on the panel.
+  - [ ] **Button 2, on the outside of the housing:** a red button on the outside wall of the generator's metal housing, just **below the generator's nameplate** (the metal plate with the model and serial number). You can reach it without opening any door, so a passer-by, an animal or a falling branch can push it in by accident.
+
+  Each button must be **pulled out**, not pushed in. **If either one was pushed in →** twist it and pull it out. Then press **Stop/Reset** once (its lamp lights and the fault message clears), then press **Auto**.
+  **If the screen still says "Emergency Stop" with both buttons pulled out →** do not keep resetting it. The wiring to the outside button may be loose or wet. **Call** (see "Who to call").
 - [ ] **Step 4.** If the screen says **"Start Failure"**: the engine tried several times and gave up, and it will **not try again until you reset it**. Before resetting, look for the reason:
   - [ ] Fuel gauge — is there diesel?
   - [ ] Is it below freezing and the fuel might have gelled? (see Procedure 6)
@@ -153,7 +159,7 @@ container (about 1 quart) for the water-separator drain; anti-gel additive for d
 - [ ] **The 120 V cord plugged into the generator** (the ordinary household plug on the power-panel door) is **plugged in and live**. It runs the engine heater that keeps the oil warm below freezing, and the built-in battery charger. Without it the generator may not start on a cold morning.
 - [ ] **Battery Tender lamp** on the starting battery is **steady** (= battery full and maintained; the legend printed on the tender calls this the float state, shown in green). **Flashing** = still charging — wait and check again later; the tender only tells the states apart by colour (red = charging, green = nearly full), so if you cannot see the difference treat any flashing as "not yet floated". **No light at all = problem** — check the clips and the plug.
 - [ ] Fuel level. Enough for a few days of running (it burns about 2–3.6 gallons an hour).
-- [ ] Controller in **Auto**, no fault message, emergency stop pulled out.
+- [ ] Controller in **Auto**, no fault message, **both** emergency-stop buttons pulled out: the one on the control panel and the one on the outside of the housing, under the nameplate.
 - [ ] **Every enclosure door shut and latched, the controller door most of all.** Push on each door: it should not move. A door left open lets rain into the base, and that stops the generator with a **"Bund Switch"** fault (Procedure 7). **If a door will not stay latched →** wedge it shut for now and get the latch fixed.
 
 **Before each fill from October to March (or any fill that might still be in the tank by October):**
@@ -253,6 +259,7 @@ screwdriver or spanner to fit the bleed screw on the fuel filter; a flashlight.
 
 - The generator shows **Low Oil Pressure**, **High Coolant Temperature**, **Over/Under Speed** or any alternator voltage/frequency fault.
 - "Start Failure" comes back after you have reset it once and fixed the obvious things.
+- **"Emergency Stop"** will not clear even though both emergency-stop buttons are pulled out (Procedure 2, Step 3).
 - You smell fuel, see smoke from anywhere but the exhaust, or see a leak.
 - **Charge Alt Failure**, **ECU Red**, or an **ECU Amber** or **ECU Data Fail** that comes back after one reset (Procedure 8).
 - Someone moved the **Voltage Selector Switch**.

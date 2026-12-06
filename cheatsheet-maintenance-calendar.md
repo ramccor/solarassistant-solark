@@ -138,7 +138,7 @@ its service is done **on the calendar**, not on the hour meter.
   ![Generator power-panel door — item 1 (top right) is the X9 NEMA 5-15 inlet that feeds the sump heater and battery charger](images/cheat-gen-distribution-panel.png)
   *Patriot O&M manual, Figure 21. The 120 V inlet is item **1**, the round socket at the top right of the panel door. Items 2–3 and 6–7 are the generator's output receptacles — not what you are checking.*
 - [ ] Battery Tender light: on and steady (per the legend printed on the unit).
-- [ ] Generator controller shows **Auto**, no fault on the screen, the large mushroom-head E-stop button on the control panel door is pulled out (released).
+- [ ] Generator controller shows **Auto**, no fault on the screen, **both** E-stop buttons pulled out (released): the large mushroom-head button on the control panel, and the button on the outside of the enclosure under the nameplate.
 - [ ] If last winter's generator runs were too long or too short, adjust the start % or the max run time. *(Generator runbook.)*
 - [ ] Over the next two or three sunny days, check the forecast matches the actual solar curve at the new tilt.
 
