@@ -156,7 +156,7 @@ Both report protocol version 2.1, MCU 7228, COMM 1452.
 |----------|-------|
 | Packs | 12 × `E-BOX-48100V-D` |
 | Total capacity | 1200 Ah |
-| BMS firmware | `SPBMS16SRPV1.10.24.C16 (24-11-27)` — uniform across all packs |
+| BMS firmware | `SPBMS16SRPV1.10.43` — uniform across all packs (originally shipped on `SPBMS16SRPV1.10.24.C16`) |
 | Protocol reported | `V2P` |
 | Per-pack serial numbers | `[REDACTED]` × 12, all distinct |
 | Per-pack max current | 101 A charge / −101 A discharge |
