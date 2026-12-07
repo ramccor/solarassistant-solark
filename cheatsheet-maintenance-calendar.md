@@ -138,7 +138,7 @@ its service is done **on the calendar**, not on the hour meter.
   ![Generator power-panel door — item 1 (top right) is the X9 NEMA 5-15 inlet that feeds the sump heater and battery charger](images/cheat-gen-distribution-panel.png)
   *Patriot O&M manual, Figure 21. The 120 V inlet is item **1**, the round socket at the top right of the panel door. Items 2–3 and 6–7 are the generator's output receptacles — not what you are checking.*
 - [ ] Battery Tender light: on and steady (per the legend printed on the unit).
-- [ ] Generator controller shows **Auto**, no fault on the screen, **both** E-stop buttons pulled out (released): the large mushroom-head button on the control panel, and the button on the outside of the enclosure under the nameplate.
+- [ ] Generator controller shows **Auto**, no fault on the screen, the large mushroom-head E-stop button on the control panel pulled out (released).
 - [ ] If last winter's generator runs were too long or too short, adjust the start % or the max run time. *(Generator runbook.)*
 - [ ] Over the next two or three sunny days, check the forecast matches the actual solar curve at the new tilt.
 
@@ -180,7 +180,7 @@ helper to check the lights, light grease for the coupler, wheel chocks.
 - [ ] **Hub oil seals / axle seals** not leaking.
 - [ ] **Lug nuts** all present and tight.
 - [ ] **Frame and cross-members**: no cracks, broken welds or holes.
-- [ ] **Every enclosure door shut, latched and locked**, the controller door most of all. Push on each one: it should not move. An open door lets rain into the base, and that stops the generator with a **"Bund Switch"** fault (generator page, Procedure 7).
+- [ ] **Every enclosure door shut, latched and locked**, the controller door most of all. Push on each one: it should not move. An open door lets rain into the base, and that stops the generator with a **"Bund Switch"** fault (generator page, Procedure 7). A power-panel door (lower rear) that is not fully shut trips its safety switch and stops the generator with **"CANOPY EMG STOP"**.
 - [ ] **Mud flaps** mounted and undamaged.
 - [ ] **Drawbar / coupler**: tongue not cracked, safety cable good, coupler locks onto the ball/pintle. Lubricate the coupler lightly — **never hammer it**.
 - [ ] **Safety chains crossed** and hooked; **breakaway cable** to the tow vehicle frame, with slack to move but not so much it drags.

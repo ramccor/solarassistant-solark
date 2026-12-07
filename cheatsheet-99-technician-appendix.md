@@ -153,7 +153,7 @@ routinely below ~10 %** (LFP warranty). The installer's stated emergency floor i
 |---|---|---|
 | Generator bogs / breaker trips shortly after qualifying | Charge current + loads exceed generator rating | Lower **Gen A** (per inverter). Shed heavy loads while charging. |
 | Sol-Ark shows AC briefly then rejects it; **F60** Gen_Volt_or_Fre_Fault | Frequency or voltage outside limits — usually overload pulling it under 60 Hz | Lower Gen A; check governor; keep loads light until SOC recovers |
-| Gen Signal on but nothing cranks | Two-wire loop open, DSE not in Auto, Start Failure latched, E-stop in (panel **or canopy** switch) | DSE to Auto; release both E-stops; loop is on the **master's** pins 7 & 8 (N.O. dry contact); reset DSE |
+| Gen Signal on but nothing cranks | Two-wire loop open, DSE not in Auto, Start Failure latched, E-stop in, or CANOPY EMG STOP (power-panel door switch open) | DSE to Auto; release E-stop / latch power-panel door; loop is on the **master's** pins 7 & 8 (N.O. dry contact); reset DSE |
 | Gen Signal never comes on | TOU interval without ☑ Charge; Gen Down Time still counting; Max Gen Runtime hit | Check TOU intervals; check Gen Down Time; clear with Gen Force |
 | Charging stops at ~95 % with generator running | Normal cutoff | Set an upper limit via TOU if it must stop sooner |
 | Generator ran for hours, SOC barely moved | Gen A too low for the bank, or heavy loads | Raise Gen A within generator capacity; check load |
@@ -216,16 +216,25 @@ filter, flat starting battery. **Latching safety stops:** low oil pressure, high
 temperature, over/under-speed, E-stop, alternator under/over-voltage or over-frequency —
 the Sol-Ark cannot clear them.
 
-**Emergency Stop: two switches.** Besides the panel mushroom switch (Patriot Table 7 item 6),
-the enclosure carries a **canopy emergency stop switch** on its outside wall, below the
-generating-set nameplate (Patriot Table 8 item 12, Figure 7 *"100 kW Patriot generating set,
-fuel pump side"*). Both raise the same DSE "Emergency Stop" shutdown. The canopy switch (with
-the canopy lamp supply) comes into the panel through the *"Connector for external devices"*
-(Table 7 item 10). Figure 7 shows the 100 kW set, so the switch's position on this 40 kW
-enclosure is **not yet confirmed on site**. If "Emergency Stop" will not clear with both switches
-released, suspect the canopy-switch wiring or the item 10 connector. DSE emergency-stop inputs
-are normally wired fail-safe (normally closed), so an open circuit trips like a pressed button.
-This is general DSE practice, not confirmed in the Patriot manual.
+**Emergency-stop circuits: two alarms.**
+- **"Emergency Stop"**: the panel mushroom switch (Patriot Table 7 item 6). Assumed to give
+  the standard DSE text; not yet seen on site.
+- **"CANOPY EMG STOP"**: a Wildcat-configured DSE input, seen on site Dec 2026; the text is not
+  in the Patriot manual. On this unit it is the **power-panel door safety switch** (confirmed on
+  site). The Patriot manual (Figure 3 item 8; power-panel warnings) describes that switch:
+  *"Opening the power panel door when the generating set is running stops the engine
+  automatically due to the action of a safety switch fitted inside to the panel door."* The
+  circuit comes into the panel through the *"Connector for external devices"* (Table 7 item 10),
+  shared with the canopy lamp supply. There is **no** E-stop button on the power-panel door.
+  The Patriot manual also shows an external canopy E-stop button below the nameplate
+  (Table 8 item 12, Figure 7, 100 kW set). Whether this 40 kW enclosure has one is not yet
+  confirmed. If it does, it is likely on the same input.
+
+If CANOPY EMG STOP persists with the power-panel door latched, suspect the door switch
+(wet, bent, misaligned with the door) or the item 10 connector. DSE E-stop-type inputs are
+normally wired fail-safe (normally closed), so an open circuit trips like an open door. This
+is general DSE practice, not confirmed in the Patriot manual. Isolate before opening the power
+panel: its output terminals are live *"even if the generating set may not be running"*.
 
 **Bund Switch** (DSE text *"Fuel Tank Bund Level High — the module detected that the fuel
 tank bund level switch had activated"*, DSE 7320 MKII §7.3–7.5; Wildcat configures it as a
