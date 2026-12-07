@@ -36,7 +36,7 @@ generator is the towable diesel set outside.
 | The big generator is broken and you have a portable 240 V generator | **Procedure 5** — portable generator |
 | It is autumn or the first cold night is coming | **Procedure 6** — cold-weather checks |
 | Monday morning the generator ran for 20 minutes on its own | **Normal.** That is its weekly self-test. |
-| Generator has stopped and its screen says **"CANOPY EMG STOP"** | **Procedure 2, Step 3** — almost always the **power-panel door** (lower rear door) is not fully shut |
+| Generator has stopped and its screen says **"CANOPY EMG STOP"** | **Procedure 2, Step 3** — almost always the **power-panel door** (lower rear door) is not fully shut; otherwise the red stop button on the outside of the housing |
 | Generator has stopped and its screen says **"Emergency Stop"** | **Procedure 2, Step 3** — the red emergency-stop button on the control panel |
 | Generator has stopped and its screen says **"Bund Switch"** (or "Fuel Tank Bund Level High") | **Procedure 7** — liquid in the base |
 | Any other message on the generator screen: **Fuel Level Low**, **DC Battery Low Voltage**, **Charge Alt Failure**, **Water in Fuel**, **ECU Amber**, **ECU Red**, **ECU Data Fail** | **Procedure 8** — fault messages |
@@ -76,10 +76,11 @@ generator, and you can check it yourself.
 - [ ] **Step 2.** Check the **Auto** light is on. **If it is not →** press the **Auto** button once. Its light comes on. Within a couple of minutes the generator cranks and starts. **Done — go back to Procedure 1, Step 5.**
 - [ ] **Step 3.** Two different things can stop the generator as an emergency stop. The screen tells you which:
   - [ ] **"CANOPY EMG STOP"** (in capitals, as the alarm) → the **power-panel door** is not fully shut. That is the lower door at the rear, directly under the controller door. A safety switch inside it stops the engine whenever the door opens, even a little. **Push that door firmly shut and latch it.** It should not move when you push on it. **Do not open it to look inside**: it is live even with the generator stopped.
+    **If the door was already latched →** check the **outside emergency-stop button**: a red button on the **left side wall** of the housing as you face the rear doors, about **8 in from the rear corner** and **5–6 ft above the ground**. You can reach it without opening any door, so a passer-by, an animal or a branch can push it in. **If it is pushed in →** twist it and pull it out.
   - [ ] **"Emergency Stop"** → the large round red **EMERGENCY STOP** mushroom button on the control panel (the only big push-button on the panel) has been pushed in. **Twist it and pull it out.**
 
   Then press **Stop/Reset** once (its lamp lights and the fault message clears), then press **Auto**.
-  **If the message comes back, or will not clear with the power-panel door latched and the button pulled out →** do not keep resetting it, and do not open the power-panel door. The door switch may be wet, bent or out of line with the door. **Call** (see "Who to call").
+  **If the message comes back, or will not clear with the power-panel door latched and both buttons pulled out →** do not keep resetting it, and do not open the power-panel door. The door switch may be wet, bent or out of line with the door. **Call** (see "Who to call").
 - [ ] **Step 4.** If the screen says **"Start Failure"**: the engine tried several times and gave up, and it will **not try again until you reset it**. Before resetting, look for the reason:
   - [ ] Fuel gauge — is there diesel?
   - [ ] Is it below freezing and the fuel might have gelled? (see Procedure 6)
@@ -160,7 +161,7 @@ container (about 1 quart) for the water-separator drain; anti-gel additive for d
 - [ ] **The 120 V cord plugged into the generator** (the ordinary household plug on the power-panel door) is **plugged in and live**. It runs the engine heater that keeps the oil warm below freezing, and the built-in battery charger. Without it the generator may not start on a cold morning.
 - [ ] **Battery Tender lamp** on the starting battery is **steady** (= battery full and maintained; the legend printed on the tender calls this the float state, shown in green). **Flashing** = still charging — wait and check again later; the tender only tells the states apart by colour (red = charging, green = nearly full), so if you cannot see the difference treat any flashing as "not yet floated". **No light at all = problem** — check the clips and the plug.
 - [ ] Fuel level. Enough for a few days of running (it burns about 2–3.6 gallons an hour).
-- [ ] Controller in **Auto**, no fault message, emergency-stop button on the control panel pulled out.
+- [ ] Controller in **Auto**, no fault message, **both** emergency-stop buttons pulled out: the one on the control panel, and the one outside on the **left side wall** of the housing as you face the rear doors, about **8 in from the rear corner** and **5–6 ft above the ground**.
 - [ ] **Every enclosure door shut and latched, the controller door most of all.** Push on each door: it should not move. A door left open lets rain into the base, and that stops the generator with a **"Bund Switch"** fault (Procedure 7). The **power-panel door** (lower rear) matters too: if it springs open even slightly, its safety switch stops the generator with **"CANOPY EMG STOP"** (Procedure 2, Step 3). **If a door will not stay latched →** wedge it shut for now and get the latch fixed.
 
 **Before each fill from October to March (or any fill that might still be in the tank by October):**
@@ -260,7 +261,7 @@ screwdriver or spanner to fit the bleed screw on the fuel filter; a flashlight.
 
 - The generator shows **Low Oil Pressure**, **High Coolant Temperature**, **Over/Under Speed** or any alternator voltage/frequency fault.
 - "Start Failure" comes back after you have reset it once and fixed the obvious things.
-- **"CANOPY EMG STOP"** will not clear, or keeps coming back, with the power-panel door shut and latched; or **"Emergency Stop"** will not clear with the panel button pulled out (Procedure 2, Step 3).
+- **"CANOPY EMG STOP"** will not clear, or keeps coming back, with the power-panel door shut and latched and the outside stop button pulled out; or **"Emergency Stop"** will not clear with the panel button pulled out (Procedure 2, Step 3).
 - You smell fuel, see smoke from anywhere but the exhaust, or see a leak.
 - **Charge Alt Failure**, **ECU Red**, or an **ECU Amber** or **ECU Data Fail** that comes back after one reset (Procedure 8).
 - Someone moved the **Voltage Selector Switch**.

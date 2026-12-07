@@ -153,7 +153,7 @@ routinely below ~10 %** (LFP warranty). The installer's stated emergency floor i
 |---|---|---|
 | Generator bogs / breaker trips shortly after qualifying | Charge current + loads exceed generator rating | Lower **Gen A** (per inverter). Shed heavy loads while charging. |
 | Sol-Ark shows AC briefly then rejects it; **F60** Gen_Volt_or_Fre_Fault | Frequency or voltage outside limits — usually overload pulling it under 60 Hz | Lower Gen A; check governor; keep loads light until SOC recovers |
-| Gen Signal on but nothing cranks | Two-wire loop open, DSE not in Auto, Start Failure latched, E-stop in, or CANOPY EMG STOP (power-panel door switch open) | DSE to Auto; release E-stop / latch power-panel door; loop is on the **master's** pins 7 & 8 (N.O. dry contact); reset DSE |
+| Gen Signal on but nothing cranks | Two-wire loop open, DSE not in Auto, Start Failure latched, E-stop in, or CANOPY EMG STOP (power-panel door switch open or canopy E-stop in) | DSE to Auto; release E-stops / latch power-panel door; loop is on the **master's** pins 7 & 8 (N.O. dry contact); reset DSE |
 | Gen Signal never comes on | TOU interval without ☑ Charge; Gen Down Time still counting; Max Gen Runtime hit | Check TOU intervals; check Gen Down Time; clear with Gen Force |
 | Charging stops at ~95 % with generator running | Normal cutoff | Set an upper limit via TOU if it must stop sooner |
 | Generator ran for hours, SOC barely moved | Gen A too low for the bank, or heavy loads | Raise Gen A within generator capacity; check load |
@@ -226,11 +226,12 @@ the Sol-Ark cannot clear them.
   automatically due to the action of a safety switch fitted inside to the panel door."* The
   circuit comes into the panel through the *"Connector for external devices"* (Table 7 item 10),
   shared with the canopy lamp supply. There is **no** E-stop button on the power-panel door.
-  The Patriot manual also shows an external canopy E-stop button below the nameplate
-  (Table 8 item 12, Figure 7, 100 kW set). Whether this 40 kW enclosure has one is not yet
-  confirmed. If it does, it is likely on the same input.
+  The enclosure also has an **external canopy E-stop button** (Patriot Table 8 item 12,
+  Figure 7): **confirmed on site** on the left side wall as you face the rear doors, about
+  8 in from the rear corner, 5–6 ft above ground. It is presumed to share the CANOPY EMG STOP
+  input with the door switch (series loop through item 10); not yet tested.
 
-If CANOPY EMG STOP persists with the power-panel door latched, suspect the door switch
+If CANOPY EMG STOP persists with the power-panel door latched and the canopy button released, suspect the door switch
 (wet, bent, misaligned with the door) or the item 10 connector. DSE E-stop-type inputs are
 normally wired fail-safe (normally closed), so an open circuit trips like an open door. This
 is general DSE practice, not confirmed in the Patriot manual. Isolate before opening the power
