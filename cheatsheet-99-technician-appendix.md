@@ -228,7 +228,7 @@ the Sol-Ark cannot clear them.
   shared with the canopy lamp supply. There is **no** E-stop button on the power-panel door.
   The enclosure also has an **external canopy E-stop button** (Patriot Table 8 item 12,
   Figure 7): **confirmed on site** on the left side wall as you face the rear doors, about
-  8 in from the rear corner, 5–6 ft above ground. It is presumed to share the CANOPY EMG STOP
+  8 in from the rear corner, about 6 ft above ground (trailer-mounted). It is presumed to share the CANOPY EMG STOP
   input with the door switch (series loop through item 10); not yet tested.
 
 If CANOPY EMG STOP persists with the power-panel door latched and the canopy button released, suspect the door switch
